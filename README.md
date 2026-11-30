@@ -1,7 +1,6 @@
 # arkadAS: Student Insurance Package Concept
 
-A two-person group project from a summer internship (July 2026) in a bancassurance unit. We designed a product concept for university students, aged 18 to 25, that combines insurance cover with everyday assistance services, offered through a bank's mobile app.
-
+A two-person group project from a summer internship (July 2026) in a bancassurance unit. We designed a student-friendly package for university students, aged 18 to 25, that combines insurance cover with everyday assistance services and is offered through a bank's mobile app. The goal is long-term customer acquisition: build the relationship at the student stage and keep it through graduation and beyond.
 This repository holds my part of the data work: the analysis of a short survey we ran to test demand for the concept.
 
 ## What the project covered
@@ -27,8 +26,8 @@ The concept itself is not published here.
 | Next most wanted | Erasmus / visa support (17), phone / laptop insurance (14) |
 | Classic accident / hospital cash | 0 picks |
 
-![Willingness to pay](charts/willingness_to_pay.png)
-![Most wanted items](charts/most_wanted_features.png)
+![Willingness to pay](willingness_to_pay.png)
+![Most wanted items](most_wanted_features.png)
 
 ### Limitations
 
