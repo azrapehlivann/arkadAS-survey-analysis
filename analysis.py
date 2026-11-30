@@ -62,11 +62,11 @@ def hbar(series, title, subtitle, path, pct_base=None):
 hbar(willingness.sort_values(),
      f"{N - willingness['Would use only if free'] - willingness['Not interested']} of {N} respondents are open to paying",
      "Willingness to pay, n = 36 (single choice)",
-     "charts/willingness_to_pay.png", pct_base=N)
+     "willingness_to_pay.png", pct_base=N)
 hbar(features,
      "Services, not classic cover, drew the most votes",
      "Most wanted items, 73 picks (up to 3 per respondent)",
-     "charts/most_wanted_features.png")
+     "most_wanted_features.png")
 
 open_to_pay = N - willingness["Would use only if free"] - willingness["Not interested"]
 print(f"Open to paying: {open_to_pay}/{N} = {open_to_pay / N:.1%}")
